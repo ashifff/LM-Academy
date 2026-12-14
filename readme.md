@@ -2,6 +2,8 @@
 
 A professional educational website for **LM Internationals Academy**, designed with a modern, responsive layout and a distinct academic branding.
 
+click here to view the project :https://lm-internationals-academy.netlify.app/
+
 ## 🎨 Design System
 
 The website strictly follows the academy's official branding guidelines:
